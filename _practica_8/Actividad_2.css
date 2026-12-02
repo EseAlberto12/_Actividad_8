@@ -1,0 +1,38 @@
+#contenedor {
+    width: 80%;
+    max-width: 950px;
+}
+
+#cabecera {
+    font-size: 2em;
+    margin-bottom: 0.5em;
+}
+
+#logo h2 {
+    margin: 0;
+}
+
+#menu {
+    margin-bottom: 2em;
+}
+
+#menu li {
+    display: inline;
+    margin-right: 15px;
+}
+
+#menu a {
+    text-decoration: none;
+    color: blue;
+}
+
+#contenido {
+    background-color: gray;
+    border: 2px solid red;
+    color: white;
+}
+
+.articulo h2 {
+    font-family: Verdana, sans-serif;
+    color: red;
+}

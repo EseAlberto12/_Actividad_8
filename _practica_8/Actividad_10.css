@@ -1,0 +1,106 @@
+body {
+  background-color: #ece9e2;
+  font-family: "Lora", serif;
+}
+
+.galeria {
+  width: 700px;
+  margin: 0 auto;
+}
+
+.tarjeta {
+  position: relative;
+  float: left;
+  width: 300px;
+  height: 200px;
+  margin: 10px;
+  border: 10px solid white;
+  overflow: hidden;
+}
+
+.foto {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  transition: transform 0.6s;
+}
+
+.foto1 {
+  background-image: url("concierto1.jpg");
+}
+
+.foto2 {
+  background-image: url("concierto2.jpg");
+}
+
+.foto3 {
+  background-image: url("concierto3.jpg");
+}
+
+.foto4 {
+  background-image: url("concierto4.jpg");
+}
+
+.info {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  color: white;
+  background-color: rgba(204, 102, 0, 0);
+  transition: background-color 0.5s;
+}
+
+.info h2 {
+  margin-top: 20px;
+  padding: 8px 0;
+  background-color: rgba(0, 0, 0, 0.8);
+  font-family: "Oswald", sans-serif;
+  font-size: 20px;
+  text-transform: uppercase;
+  transform: translateY(-150px);
+  transition: transform 0.5s;
+}
+
+.info p {
+  margin: 15px 20px;
+  font-size: 12px;
+  font-style: italic;
+  font-weight: bold;
+  transform: translateY(200px);
+  transition: transform 0.5s;
+}
+
+.info a {
+  display: inline-block;
+  padding: 8px 14px;
+  background-color: black;
+  color: white;
+  font-family: "Oswald", sans-serif;
+  font-size: 13px;
+  text-decoration: none;
+  text-transform: uppercase;
+  opacity: 0;
+  transition: opacity 0.5s 0.3s;
+}
+
+.tarjeta:hover .foto {
+  transform: scale(1.25); 
+}
+
+.tarjeta:hover .info {
+  background-color: rgba(204, 102, 0, 0.8);
+}
+
+.tarjeta:hover .info h2 {
+  transform: translateY(0);
+}
+
+.tarjeta:hover .info p {
+  transform: translateY(0);
+}
+
+.tarjeta:hover .info a {
+  opacity: 1;
+}

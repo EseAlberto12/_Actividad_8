@@ -1,0 +1,38 @@
+body {
+  width: 900px;
+  padding: 10px;
+}
+
+.bandera {
+  float: left;
+  width: 255px;
+  height: 170px;
+  margin: 15px 18px;
+  border: 1px solid black;
+}
+
+.colombia {
+  background: linear-gradient(to bottom, yellow 33.3%, blue 33.3%, blue 66.6%, red 66.6%);
+}
+
+.francia {
+  background: linear-gradient(to right, red 33.3%, white 33.3%, white 66.6%, blue 66.6%);
+}
+
+.italia {
+  background: linear-gradient(to right, green 33.3%, white 33.3%, white 66.6%, red 66.6%);
+}
+
+.alemania {
+  clear: left;
+  color: white;
+  background: linear-gradient(to bottom, black 33.3%, red 33.3%, red 66.6%, yellow 66.6%);
+}
+
+.japon {
+  background: radial-gradient(circle, red 50px, white 51px); /* El circulo rojo del centro */
+}
+
+.polonia {
+  background: linear-gradient(to bottom, white 50%, red 50%);
+}

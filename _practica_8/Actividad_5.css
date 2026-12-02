@@ -1,0 +1,38 @@
+body {
+  font-family: Georgia, serif;
+  padding: 20px 28px;
+}
+
+.fila {
+  overflow: hidden;
+  padding: 15px 10px;
+}
+
+.separada {
+  margin-top: 50px;
+}
+
+.caja {
+  float: left;
+  width: 160px;
+  height: 65px;
+  margin-right: 60px;
+  background-color: #eee;
+  color: #888;
+  font-size: 20px;
+  text-align: center;
+  line-height: 65px;
+}
+
+.a { box-shadow: -5px -5px 0 #888; }
+.b { box-shadow: -5px -5px 5px #888; }
+.c { box-shadow: -10px -10px 0 #888; }
+.d { box-shadow: -10px -10px 5px #888; }
+.e { box-shadow: 0 0 5px #888; }
+.f { box-shadow: 0 0 5px 4px #888; }
+.g { box-shadow: 5px 5px 0 #888; }
+.h { box-shadow: 5px 5px 5px #888; }
+.i { box-shadow: 10px 10px 0 #888; }
+.j { box-shadow: inset -10px -10px 10px #888; } /* inset hace la sombra por dentro */
+.k { box-shadow: inset 0 0 5px #888; }
+.l { box-shadow: inset 0 0 10px 4px #888; }

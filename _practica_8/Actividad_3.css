@@ -1,0 +1,18 @@
+.bloque {
+  width: 400px;
+  height: 150px;
+  background-color: #ffe08a;
+  border: 4px dotted #d9480f;
+  margin: 50px;
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.bloque p {
+  font-family: "Lobster", cursive;
+  font-size: 40px;
+  color: #d9480f;
+  text-transform: uppercase; /* Lo pone todo en mayúsculas */
+}
